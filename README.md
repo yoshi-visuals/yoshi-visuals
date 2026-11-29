@@ -21,3 +21,5 @@ Real-time Three.js / WebGL split-flap departure board running live in your brows
 ## Links
 
 - **X (Twitter):** https://x.com/yoshi_visuals
+- **Instagram:** https://www.instagram.com/yoshi_codes/
+- **Threads:** https://www.threads.com/@yoshi_codes
