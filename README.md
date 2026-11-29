@@ -1,16 +1,23 @@
-## Hi there 👋
+# Yoshi / よっしぃ
 
-<!--
-**yoshi-visuals/yoshi-visuals** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Exploring AI creative coding — art & design-focused motion visuals from Japan.  
+AIとコードでアート・デザイン系の動画・リアルタイム3Dを探求中。
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Works
+
+### PLATFORM 0
+Real-time Three.js / WebGL split-flap departure board running live in your browser (no recorded video, no generative AI video).  
+ブラウザ上で Three.js / WebGL がリアルタイム描画する反転フラップ式発車標の60秒短編デモ。
+
+[![PLATFORM 0](https://yoshi-visuals.github.io/platform-0/ogp.jpg)](https://yoshi-visuals.github.io/platform-0/)
+
+- **Live Demo:** https://yoshi-visuals.github.io/platform-0/
+- **Repository:** [yoshi-visuals/platform-0](https://github.com/yoshi-visuals/platform-0)
+
+---
+
+## Links
+
+- **X (Twitter):** https://x.com/yoshi_visuals
