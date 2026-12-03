@@ -16,6 +16,15 @@ Real-time Three.js / WebGL split-flap departure board running live in your brows
 - **Live Demo:** https://yoshi-visuals.github.io/platform-0/
 - **Repository:** [yoshi-visuals/platform-0](https://github.com/yoshi-visuals/platform-0)
 
+### RESONANCE
+Real-time Three.js / WebGPU 3D fluid and one-million-grain pigment simulation running live in your browser (no recorded video, no generative AI video; WebGPU desktop browser recommended).  
+ブラウザ上で Three.js / WebGPU が3D流体と100万粒の色粉をリアルタイム描画する約38秒の短編デモ（WebGPU対応ブラウザ・PC推奨）。
+
+[![RESONANCE](https://yoshi-visuals.github.io/resonance/ogp.jpg)](https://yoshi-visuals.github.io/resonance/)
+
+- **Live Demo:** https://yoshi-visuals.github.io/resonance/
+- **Repository:** [yoshi-visuals/resonance](https://github.com/yoshi-visuals/resonance)
+
 ---
 
 ## Links
