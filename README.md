@@ -25,6 +25,15 @@ Real-time Three.js / WebGPU 3D fluid and one-million-grain pigment simulation ru
 - **Live Demo:** https://yoshi-visuals.github.io/resonance/
 - **Repository:** [yoshi-visuals/resonance](https://github.com/yoshi-visuals/resonance)
 
+### BAYSIDE 1987
+Real-time Three.js / WebGL bayside train short blending photorealism and 1980s anime, running live in your browser (no recorded video, no generative AI video).  
+ブラウザ上で Three.js / WebGL がリアルタイム描画する、実写と80年代アニメが交錯する湾岸鉄道の57秒短編デモ。
+
+[![BAYSIDE 1987](https://yoshi-visuals.github.io/bayside-1987/ogp.jpg)](https://yoshi-visuals.github.io/bayside-1987/)
+
+- **Live Demo:** https://yoshi-visuals.github.io/bayside-1987/
+- **Repository:** [yoshi-visuals/bayside-1987](https://github.com/yoshi-visuals/bayside-1987)
+
 ---
 
 ## Links
