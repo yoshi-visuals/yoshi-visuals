@@ -5,34 +5,38 @@ AIとコードでアート・デザイン系の動画・リアルタイム3Dを�
 
 ---
 
+## Gallery
+
+### YOSHI / SHORTS
+A real-time 3D short film gallery rendered live in your browser with Three.js (WebGL 2 / WebGPU) — each work is sealed inside a colorless quartz monolith drifting through a crystal geode. No recorded video, no generative AI video.  
+ブラウザ上で Three.js（WebGL 2 / WebGPU）がリアルタイム描画する短編3D映像の作品集。無色透明な水晶の晶洞に浮かぶモノリスに各作品を封入したギャラリー空間です（録画動画・動画生成AI不使用）。
+
+[![YOSHI / SHORTS](https://yoshi-visuals.github.io/shorts/ogp.jpg)](https://yoshi-visuals.github.io/shorts/)
+
+- **Live Gallery:** https://yoshi-visuals.github.io/shorts/
+- **Repository:** [yoshi-visuals/shorts](https://github.com/yoshi-visuals/shorts)
+
+---
+
 ## Works
 
-### PLATFORM 0
-Real-time Three.js / WebGL split-flap departure board running live in your browser (no recorded video, no generative AI video).  
-ブラウザ上で Three.js / WebGL がリアルタイム描画する反転フラップ式発車標の60秒短編デモ。
-
-[![PLATFORM 0](https://yoshi-visuals.github.io/platform-0/ogp.jpg)](https://yoshi-visuals.github.io/platform-0/)
-
-- **Live Demo:** https://yoshi-visuals.github.io/platform-0/
-- **Repository:** [yoshi-visuals/platform-0](https://github.com/yoshi-visuals/platform-0)
-
-### RESONANCE
+### 02 — RESONANCE
 Real-time Three.js / WebGPU 3D fluid and one-million-grain pigment simulation running live in your browser (no recorded video, no generative AI video; WebGPU desktop browser recommended).  
 ブラウザ上で Three.js / WebGPU が3D流体と100万粒の色粉をリアルタイム描画する約38秒の短編デモ（WebGPU対応ブラウザ・PC推奨）。
 
-[![RESONANCE](https://yoshi-visuals.github.io/resonance/ogp.jpg)](https://yoshi-visuals.github.io/resonance/)
+[![RESONANCE](https://yoshi-visuals.github.io/shorts/resonance/ogp.jpg)](https://yoshi-visuals.github.io/shorts/resonance/)
 
-- **Live Demo:** https://yoshi-visuals.github.io/resonance/
-- **Repository:** [yoshi-visuals/resonance](https://github.com/yoshi-visuals/resonance)
+- **Live Demo:** https://yoshi-visuals.github.io/shorts/resonance/
+- **Folder:** [yoshi-visuals/shorts/resonance](https://github.com/yoshi-visuals/shorts/tree/main/resonance)
 
-### BAYSIDE 1987
-Real-time Three.js / WebGL bayside train short blending photorealism and 1980s anime, running live in your browser (no recorded video, no generative AI video).  
-ブラウザ上で Three.js / WebGL がリアルタイム描画する、実写と80年代アニメが交錯する湾岸鉄道の57秒短編デモ。
+### 01 — PLATFORM 0
+Real-time Three.js / WebGL split-flap departure board running live in your browser (no recorded video, no generative AI video).  
+ブラウザ上で Three.js / WebGL がリアルタイム描画する反転フラップ式発車標の60秒短編デモ。
 
-[![BAYSIDE 1987](https://yoshi-visuals.github.io/bayside-1987/ogp.jpg)](https://yoshi-visuals.github.io/bayside-1987/)
+[![PLATFORM 0](https://yoshi-visuals.github.io/shorts/platform-0/ogp.jpg)](https://yoshi-visuals.github.io/shorts/platform-0/)
 
-- **Live Demo:** https://yoshi-visuals.github.io/bayside-1987/
-- **Repository:** [yoshi-visuals/bayside-1987](https://github.com/yoshi-visuals/bayside-1987)
+- **Live Demo:** https://yoshi-visuals.github.io/shorts/platform-0/
+- **Folder:** [yoshi-visuals/shorts/platform-0](https://github.com/yoshi-visuals/shorts/tree/main/platform-0)
 
 ---
 
