@@ -40,6 +40,20 @@ A collection of interactive 3D dioramas rendered live in your browser with Three
 
 ---
 
+## YOSHI / GAMES
+
+A collection of real-time 3D games rendered live in your browser with Three.js / WebGL 2 — playable directly on PC and smartphone with nothing to install. No recorded video, no generative AI video.  
+ブラウザ上で Three.js / WebGL 2 がリアルタイム描画する3Dゲームの作品集。PC・スマホからインストール不要ですぐに遊べます（録画動画・動画生成AI不使用）。
+
+- **Live Gallery:** https://yoshi-visuals.github.io/games/
+- **Repository:** [yoshi-visuals/games](https://github.com/yoshi-visuals/games)
+
+| No. | Preview | Title | Renderer | Live Demo | Folder |
+| --- | --- | --- | --- | --- | --- |
+| 01 | <a href="https://yoshi-visuals.github.io/games/sunset-soda/"><img src="https://yoshi-visuals.github.io/games/sunset-soda/ogp.jpg" alt="SUNSET SODA" width="160"></a> | **SUNSET SODA** | WebGL 2 | [Open](https://yoshi-visuals.github.io/games/sunset-soda/) | [`sunset-soda/`](https://github.com/yoshi-visuals/games/tree/main/sunset-soda) |
+
+---
+
 ## Links
 
 - **X (Twitter):** https://x.com/yoshi_visuals
