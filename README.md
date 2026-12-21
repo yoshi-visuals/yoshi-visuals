@@ -15,41 +15,13 @@ A real-time 3D short film gallery rendered live in your browser with Three.js (W
 - **Live Gallery:** https://yoshi-visuals.github.io/shorts/
 - **Repository:** [yoshi-visuals/shorts](https://github.com/yoshi-visuals/shorts)
 
-### 01 — PLATFORM 0
-Real-time Three.js / WebGL split-flap departure board running live in your browser (no recorded video, no generative AI video).  
-ブラウザ上で Three.js / WebGL がリアルタイム描画する反転フラップ式発車標の60秒短編デモ。
-
-[![PLATFORM 0](https://yoshi-visuals.github.io/shorts/platform-0/ogp.jpg)](https://yoshi-visuals.github.io/shorts/platform-0/)
-
-- **Live Demo:** https://yoshi-visuals.github.io/shorts/platform-0/
-- **Folder:** [yoshi-visuals/shorts/platform-0](https://github.com/yoshi-visuals/shorts/tree/main/platform-0)
-
-### 02 — RESONANCE
-Real-time Three.js / WebGPU 3D fluid and one-million-grain pigment simulation running live in your browser (no recorded video, no generative AI video; WebGPU desktop browser recommended).  
-ブラウザ上で Three.js / WebGPU が3D流体と100万粒の色粉をリアルタイム描画する約38秒の短編デモ（WebGPU対応ブラウザ・PC推奨）。
-
-[![RESONANCE](https://yoshi-visuals.github.io/shorts/resonance/ogp.jpg)](https://yoshi-visuals.github.io/shorts/resonance/)
-
-- **Live Demo:** https://yoshi-visuals.github.io/shorts/resonance/
-- **Folder:** [yoshi-visuals/shorts/resonance](https://github.com/yoshi-visuals/shorts/tree/main/resonance)
-
-### 03 — BAYSIDE 1987
-Real-time 1980s cel-anime bayside short rendered live in your browser with Three.js / WebGL 2 (no recorded video, no generative AI video).  
-ブラウザ上で Three.js / WebGL 2 が80年代セルアニメ調のベイサイドをリアルタイム描画する約57秒の短編デモ。
-
-[![BAYSIDE 1987](https://yoshi-visuals.github.io/shorts/bayside-1987/ogp.jpg)](https://yoshi-visuals.github.io/shorts/bayside-1987/)
-
-- **Live Demo:** https://yoshi-visuals.github.io/shorts/bayside-1987/
-- **Folder:** [yoshi-visuals/shorts/bayside-1987](https://github.com/yoshi-visuals/shorts/tree/main/bayside-1987)
-
-### 04 — BAYSIDE 1987 HYBRID
-Real-time bayside short blending photorealism and 1980s cel-anime, rendered live in your browser with Three.js / WebGL 2 (no recorded video, no generative AI video).  
-ブラウザ上で Three.js / WebGL 2 が実写と80年代セルアニメが交錯するベイサイドをリアルタイム描画する約57秒の短編デモ。
-
-[![BAYSIDE 1987 HYBRID](https://yoshi-visuals.github.io/shorts/bayside-1987-hybrid/ogp.jpg)](https://yoshi-visuals.github.io/shorts/bayside-1987-hybrid/)
-
-- **Live Demo:** https://yoshi-visuals.github.io/shorts/bayside-1987-hybrid/
-- **Folder:** [yoshi-visuals/shorts/bayside-1987-hybrid](https://github.com/yoshi-visuals/shorts/tree/main/bayside-1987-hybrid)
+| No. | Preview | Title | Renderer | Live Demo | Folder |
+| --- | --- | --- | --- | --- | --- |
+| 01 | <a href="https://yoshi-visuals.github.io/shorts/platform-0/"><img src="https://yoshi-visuals.github.io/shorts/platform-0/ogp.jpg" alt="PLATFORM 0" width="160"></a> | **PLATFORM 0** | WebGL 2 | [Open](https://yoshi-visuals.github.io/shorts/platform-0/) | [`platform-0/`](https://github.com/yoshi-visuals/shorts/tree/main/platform-0) |
+| 02 | <a href="https://yoshi-visuals.github.io/shorts/resonance/"><img src="https://yoshi-visuals.github.io/shorts/resonance/ogp.jpg" alt="RESONANCE" width="160"></a> | **RESONANCE** | WebGPU (PC) | [Open](https://yoshi-visuals.github.io/shorts/resonance/) | [`resonance/`](https://github.com/yoshi-visuals/shorts/tree/main/resonance) |
+| 03 | <a href="https://yoshi-visuals.github.io/shorts/bayside-1987/"><img src="https://yoshi-visuals.github.io/shorts/bayside-1987/ogp.jpg" alt="BAYSIDE 1987" width="160"></a> | **BAYSIDE 1987** | WebGL 2 | [Open](https://yoshi-visuals.github.io/shorts/bayside-1987/) | [`bayside-1987/`](https://github.com/yoshi-visuals/shorts/tree/main/bayside-1987) |
+| 04 | <a href="https://yoshi-visuals.github.io/shorts/bayside-1987-hybrid/"><img src="https://yoshi-visuals.github.io/shorts/bayside-1987-hybrid/ogp.jpg" alt="BAYSIDE 1987 HYBRID" width="160"></a> | **BAYSIDE 1987 HYBRID** | WebGL 2 | [Open](https://yoshi-visuals.github.io/shorts/bayside-1987-hybrid/) | [`bayside-1987-hybrid/`](https://github.com/yoshi-visuals/shorts/tree/main/bayside-1987-hybrid) |
+| 05 | <a href="https://yoshi-visuals.github.io/shorts/summer-line/"><img src="https://yoshi-visuals.github.io/shorts/summer-line/ogp.jpg" alt="SUMMER LINE" width="160"></a> | **SUMMER LINE** | WebGPU (PC) | [Open](https://yoshi-visuals.github.io/shorts/summer-line/) | [`summer-line/`](https://github.com/yoshi-visuals/shorts/tree/main/summer-line) |
 
 ---
 
@@ -61,14 +33,9 @@ A collection of interactive 3D dioramas rendered live in your browser with Three
 - **Live Gallery:** https://yoshi-visuals.github.io/dioramas/
 - **Repository:** [yoshi-visuals/dioramas](https://github.com/yoshi-visuals/dioramas)
 
-### 01 — A LIGHT LEFT ON FOR THE CAT
-Real-time Three.js / WebGL 2 floating cross-section diorama of a rainy ferry landing after the last boat — an amber shelter lamp left on for a tuxedo cat, a teal mercury haze, and a pulsing red beacon (no recorded video, no generative AI video).  
-最終便のあとの雨の渡船場。待合小屋のハチワレ猫のために残された濃琥珀の灯りと、水銀灯の青緑の霞、赤灯台、水中断面をブラウザ上でリアルタイム描画する3Dジオラマ。
-
-[![A LIGHT LEFT ON FOR THE CAT](https://yoshi-visuals.github.io/dioramas/a-light-left-on-for-the-cat/ogp.jpg)](https://yoshi-visuals.github.io/dioramas/a-light-left-on-for-the-cat/)
-
-- **Live Demo:** https://yoshi-visuals.github.io/dioramas/a-light-left-on-for-the-cat/
-- **Folder:** [yoshi-visuals/dioramas/a-light-left-on-for-the-cat](https://github.com/yoshi-visuals/dioramas/tree/main/a-light-left-on-for-the-cat)
+| No. | Preview | Title | Renderer | Live Demo | Folder |
+| --- | --- | --- | --- | --- | --- |
+| 01 | <a href="https://yoshi-visuals.github.io/dioramas/a-light-left-on-for-the-cat/"><img src="https://yoshi-visuals.github.io/dioramas/a-light-left-on-for-the-cat/ogp.jpg" alt="A LIGHT LEFT ON FOR THE CAT" width="160"></a> | **A LIGHT LEFT ON FOR THE CAT** | WebGL 2 | [Open](https://yoshi-visuals.github.io/dioramas/a-light-left-on-for-the-cat/) | [`a-light-left-on-for-the-cat/`](https://github.com/yoshi-visuals/dioramas/tree/main/a-light-left-on-for-the-cat) |
 
 ---
 
