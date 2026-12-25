@@ -55,6 +55,20 @@ A collection of real-time 3D games rendered live in your browser with Three.js /
 
 ---
 
+## YOSHI / TOYS
+
+A collection of tactile 3D toys rendered live in your browser with Three.js / WebGL 2 — touch, stretch, flick, and play with procedural sound on PC and smartphone. No recorded video, no generative AI video.  
+ブラウザ上で Three.js / WebGL 2 がリアルタイム描画する3D触覚トイの作品集。PC・スマホから触って、伸ばして、弾いて、その場で生成される音とともに遊べます（録画動画・動画生成AI不使用）。
+
+- **Live Gallery:** https://yoshi-visuals.github.io/toys/
+- **Repository:** [yoshi-visuals/toys](https://github.com/yoshi-visuals/toys)
+
+| No. | Preview | Title | Renderer | Live Demo | Folder |
+| --- | --- | --- | --- | --- | --- |
+| 01 | <a href="https://yoshi-visuals.github.io/toys/bakemochi/"><img src="https://yoshi-visuals.github.io/toys/bakemochi/ogp.jpg" alt="BAKEMOCHI" width="160"></a> | **BAKEMOCHI** | WebGL 2 | [Open](https://yoshi-visuals.github.io/toys/bakemochi/) | [`bakemochi/`](https://github.com/yoshi-visuals/toys/tree/main/bakemochi) |
+
+---
+
 ## Links
 
 - **X (Twitter):** https://x.com/yoshi_visuals
