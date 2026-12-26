@@ -24,6 +24,7 @@ A real-time 3D short film gallery rendered live in your browser with Three.js (W
 | 05 | <a href="https://yoshi-visuals.github.io/shorts/summer-line/"><img src="https://yoshi-visuals.github.io/shorts/summer-line/ogp.jpg" alt="SUMMER LINE" width="160"></a> | **SUMMER LINE** | WebGPU (PC) | [Open](https://yoshi-visuals.github.io/shorts/summer-line/) | [`summer-line/`](https://github.com/yoshi-visuals/shorts/tree/main/summer-line) |
 | 06 | <a href="https://yoshi-visuals.github.io/shorts/someone-on-the-115/"><img src="https://yoshi-visuals.github.io/shorts/someone-on-the-115/ogp.jpg" alt="SOMEONE ON THE 1:15" width="160"></a> | **SOMEONE ON THE 1:15** | WebGL 2 | [Open](https://yoshi-visuals.github.io/shorts/someone-on-the-115/) | [`someone-on-the-115/`](https://github.com/yoshi-visuals/shorts/tree/main/someone-on-the-115) |
 | 07 | <a href="https://yoshi-visuals.github.io/shorts/morning-lane/"><img src="https://yoshi-visuals.github.io/shorts/morning-lane/ogp.jpg" alt="MORNING LANE" width="160"></a> | **MORNING LANE** | WebGPU (PC) | [Open](https://yoshi-visuals.github.io/shorts/morning-lane/) | [`morning-lane/`](https://github.com/yoshi-visuals/shorts/tree/main/morning-lane) |
+| 08 | <a href="https://yoshi-visuals.github.io/shorts/golden-canal/"><img src="https://yoshi-visuals.github.io/shorts/golden-canal/ogp.jpg" alt="GOLDEN CANAL" width="160"></a> | **GOLDEN CANAL** | WebGPU (PC) | [Open](https://yoshi-visuals.github.io/shorts/golden-canal/) | [`golden-canal/`](https://github.com/yoshi-visuals/shorts/tree/main/golden-canal) |
 
 ---
 
