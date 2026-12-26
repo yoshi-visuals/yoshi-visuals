@@ -41,6 +41,7 @@ A collection of interactive 3D dioramas rendered live in your browser with Three
 | --- | --- | --- | --- | --- | --- |
 | 01 | <a href="https://yoshi-visuals.github.io/dioramas/a-light-left-on-for-the-cat/"><img src="https://yoshi-visuals.github.io/dioramas/a-light-left-on-for-the-cat/ogp.jpg" alt="A LIGHT LEFT ON FOR THE CAT" width="160"></a> | **A LIGHT LEFT ON FOR THE CAT** | WebGL 2 | [Open](https://yoshi-visuals.github.io/dioramas/a-light-left-on-for-the-cat/) | [`a-light-left-on-for-the-cat/`](https://github.com/yoshi-visuals/dioramas/tree/main/a-light-left-on-for-the-cat) |
 | 02 | <a href="https://yoshi-visuals.github.io/dioramas/lilybell-spring/"><img src="https://yoshi-visuals.github.io/dioramas/lilybell-spring/ogp.jpg" alt="LILYBELL SPRING" width="160"></a> | **LILYBELL SPRING** | WebGL 2 | [Open](https://yoshi-visuals.github.io/dioramas/lilybell-spring/) | [`lilybell-spring/`](https://github.com/yoshi-visuals/dioramas/tree/main/lilybell-spring) |
+| 03 | <a href="https://yoshi-visuals.github.io/dioramas/unwrapping-the-night/"><img src="https://yoshi-visuals.github.io/dioramas/unwrapping-the-night/ogp.jpg" alt="UNWRAPPING THE NIGHT" width="160"></a> | **UNWRAPPING THE NIGHT** | WebGL 2 | [Open](https://yoshi-visuals.github.io/dioramas/unwrapping-the-night/) | [`unwrapping-the-night/`](https://github.com/yoshi-visuals/dioramas/tree/main/unwrapping-the-night) |
 
 ---
 
